@@ -28,7 +28,7 @@ Building an e-commerce application using a microservices architecture.
 
 [View Inventory Microservice](https://github.com/parashuramrr36-hue/ecommerce-microservices-inventory-springboot)
 
-### 🎯 Currently Learning
+### 🎓 Skills I've Learned
 
 - Advanced Spring Boot
 - Microservices Architecture
