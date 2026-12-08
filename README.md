@@ -1,16 +1,44 @@
-## Hi there 👋
+# Hi, I'm Parashuram 👋
 
-<!--
-**parashuramrr36-hue/parashuramrr36-hue** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Java Backend Developer | Spring Boot | Microservices
 
-Here are some ideas to get you started:
+I'm passionate about backend development and building scalable applications using Java and Spring Boot.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Technical Skills
+
+- **Programming:** Java 21
+- **Backend:** Spring Boot, Spring Web, REST APIs
+- **Database:** PostgreSQL
+- **ORM:** Spring Data JPA, Hibernate
+- **Build Tool:** Maven
+- **Architecture:** Microservices, Saga Pattern
+- **Tools:** Spring Tool Suite (STS), Git, GitHub
+
+### 🚀 Projects
+
+**E-commerce Microservices**
+
+Building an e-commerce application using a microservices architecture.
+
+- Inventory Service
+- Product management
+- Stock reservation and release
+- REST API integration
+- PostgreSQL database
+
+[View Inventory Microservice](https://github.com/parashuramrr36-hue/ecommerce-microservices-inventory-springboot)
+
+### 🎯 Currently Learning
+
+- Advanced Spring Boot
+- Microservices Architecture
+- Distributed Systems
+- REST API Development
+
+### 🤝 Connect With Me
+
+- GitHub: [@parashuramrr36-hue](https://github.com/parashuramrr36-hue)
+
+---
+
+⭐ Thanks for visiting my profile!
